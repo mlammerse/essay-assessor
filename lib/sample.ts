@@ -15,4 +15,5 @@ Some people say that caring about the environment is too expensive or that it wi
 The good news is that people my age are actually doing something about it. Young activists have inspired millions of people to demand action from governments and companies. We might be 13, but we're the ones who are going to have to live with the consequences of decisions made today, so our voices matter.
 
 Everyone can make a difference in small ways too — using less plastic, eating less meat, turning off lights, and talking to adults about supporting better environmental policies. It might feel like one person can't change anything, but if everyone thinks that, nothing will ever change.
+
 The environment isn't just trees and animals. It's our air, our water, our food, and our future. If we don't start taking better care of it now, there might not be much left to protect.`;
