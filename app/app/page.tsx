@@ -6,6 +6,7 @@ import { UserButton } from "@clerk/nextjs";
 import type { QuestionsResponse, EvaluationResponse } from "@/lib/schemas";
 import { MicButton, SpeakButton, useVoiceSupport } from "@/app/components/voice";
 import { parseEmphasis } from "@/lib/markdown";
+import { SAMPLE_ESSAY } from "@/lib/sample";
 
 // Render AI text with *…* / **…** emphasis as bold.
 function withEmphasis(text: string) {
@@ -205,19 +206,28 @@ export default function AssessorPage() {
                   />
                 )}
               </span>
-              <button
-                className="btn btn-primary"
-                onClick={generateQuestions}
-                disabled={busy || words < 20}
-              >
-                {busy ? (
-                  <>
-                    <span className="spinner" /> Reading the essay…
-                  </>
-                ) : (
-                  "Generate questions →"
-                )}
-              </button>
+              <div className="action-group">
+                <button
+                  className="btn btn-ghost"
+                  onClick={() => setEssay(SAMPLE_ESSAY)}
+                  disabled={busy}
+                >
+                  Insert sample essay
+                </button>
+                <button
+                  className="btn btn-primary"
+                  onClick={generateQuestions}
+                  disabled={busy || words < 20}
+                >
+                  {busy ? (
+                    <>
+                      <span className="spinner" /> Reading the essay…
+                    </>
+                  ) : (
+                    "Generate questions →"
+                  )}
+                </button>
+              </div>
             </div>
             {words > 0 && words < 20 && (
               <p className="hint">Add a little more — at least a short paragraph.</p>
